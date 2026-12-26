@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
     container:
-      image: clojure:openjdk-17-tools-deps
+      image: clojure:openjdk-17-tools-deps@sha256:d5577c7b5ee914a7c187818f2669f01091ef5aa4b3a2aa9ce13e980eb54613de
 
     steps:
     - name: Checkout
