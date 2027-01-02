@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/clojure.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'foundationdb-rs/foundationdb-actions-install@v2.3.0'
+        - 'foundationdb-rs/foundationdb-actions-install@v3.0.0'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
@@ -18,8 +18,8 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'foundationdb-rs/foundationdb-actions-install@v2.3.0':
-        ref: 'v2.3.0'
-        commit: 'sha1-94c35a52d4a5fa82d8a5403850247e15b65e5066'
+    'foundationdb-rs/foundationdb-actions-install@v3.0.0':
+        ref: 'v3.0.0'
+        commit: 'sha1-c341508315a07d7be8b69cd08c6cc84d7707ffcd'
         owner_id: 95764127
         repo_id: 445073051
